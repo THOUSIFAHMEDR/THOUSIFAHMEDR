@@ -63,7 +63,7 @@ Hey, I'm **Thousif** — a BCA student at East Point College, Bengaluru, with a 
 
 | # | Project | Description | Stack | Live | Repo |
 |---|---------|-------------|-------|------|------|
-| 🌤️ | **Vagabond Sky** | Premium Weather & Travel Planner analyzing current atmospheric data and AQI to generate compatibility scores, clothing checklists, and custom threshold alerts | React 19 · TypeScript · Tailwind · Leaflet | — | [View →](https://github.com/THOUSIFAHMEDR/weather-travel-app) |
+| 🌤️ | **Vagabond Sky** | Premium Weather & Travel Planner analyzing current atmospheric data and AQI to generate compatibility scores, clothing checklists, and custom threshold alerts | React 19 · TypeScript · Tailwind · Leaflet | [Live →](https://weather-travel-app-alpha.vercel.app/) | [View →](https://github.com/THOUSIFAHMEDR/weather-travel-app) |
 | 🎵 | **Spotify Clone** | Full-stack music streaming app with JWT auth, music player, real-time search & playlist creation | HTML · CSS · JS · Node · Express · MongoDB | [Live →](https://thousif-spotify.onrender.com) | [View →](https://github.com/THOUSIFAHMEDR/spotify-clone) |
 | 🚗 | **AI Parking Simulator** | Intelligent automated parking slot optimizer using AI models | Python · Pygame · Algorithms | — | [View →](https://github.com/THOUSIFAHMEDR/Smart-AI-Parking-Simulator) |
 | 🔍 | **AI Search System** | Semantic search system for finding localized materials using NLP vector embeddings | Python · NLP · Vector Embeddings | — | [View →](https://github.com/THOUSIFAHMEDR/Smart-AI-Resource-Search-System) |
