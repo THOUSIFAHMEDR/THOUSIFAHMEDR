@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thousif Ahmed R – Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #111111;
+      --mid: #444444;
+      --light: #888888;
+      --rule: #d8d8d8;
+      --accent: #1a1a1a;
+      --badge-bg: #111;
+      --badge-txt: #fff;
+      --page: #ffffff;
+    }
+
+    body {
+      background: #e8e5e0;
+      font-family: 'DM Sans', sans-serif;
+      padding: 40px 20px;
+      color: var(--ink);
+    }
+
+    .page {
+      background: var(--page);
+      max-width: 860px;
+      margin: auto;
+      padding: 0;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.13);
+    }
+
+    /* ── TOP BAND ── */
+    .top-band {
+      background: #111;
+      color: #fff;
+      padding: 38px 48px 30px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+    }
+
+    .name {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1;
+    }
+
+    .title-tag {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #aaa;
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+      font-size: 12.5px;
+      color: #ccc;
+    }
+
+    .contact-grid a {
+      color: #ddd;
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .contact-grid a:hover { color: #fff; }
+
+    .contact-grid .dot {
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      background: #666;
+      border-radius: 50%;
+      margin: 0 6px;
+      vertical-align: middle;
+    }
+
+    /* ── BODY ── */
+    .body {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+    }
+
+    /* ── SIDEBAR ── */
+    .sidebar {
+      border-right: 1px solid var(--rule);
+      padding: 36px 28px;
+    }
+
+    .sidebar-section { margin-bottom: 32px; }
+
+    .sidebar-label {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--light);
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .skill-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .skill-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--ink);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .skill-name {
+      font-size: 12.5px;
+      color: var(--mid);
+      line-height: 1.3;
+    }
+
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 5px; }
+
+    .tag {
+      font-size: 10.5px;
+      font-weight: 500;
+      padding: 3px 8px;
+      background: #f2f2f2;
+      border: 1px solid #e0e0e0;
+      border-radius: 2px;
+      color: var(--mid);
+    }
+
+    .soft-item {
+      font-size: 12.5px;
+      color: var(--mid);
+      margin-bottom: 7px;
+      padding-left: 12px;
+      position: relative;
+    }
+
+    .soft-item::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--light);
+    }
+
+    /* ── MAIN ── */
+    .main {
+      padding: 36px 40px;
+    }
+
+    .section { margin-bottom: 32px; }
+
+    .section-head {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--light);
+      margin-bottom: 16px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    /* Summary */
+    .summary-text {
+      font-size: 13px;
+      line-height: 1.75;
+      color: var(--mid);
+    }
+
+    /* Education */
+    .edu-item { margin-bottom: 16px; }
+
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .edu-degree {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .edu-year {
+      font-size: 11.5px;
+      color: var(--light);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .edu-school {
+      font-size: 12.5px;
+      color: var(--mid);
+      margin-top: 2px;
+    }
+
+    .edu-score {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      background: #111;
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 2px;
+    }
+
+    /* Projects */
+    .project-card {
+      border: 1px solid var(--rule);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      border-radius: 2px;
+      position: relative;
+      transition: border-color .2s;
+    }
+
+    .project-card:hover { border-color: #aaa; }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .project-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .project-links { display: flex; gap: 8px; }
+
+    .project-link {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--mid);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      padding: 2px 8px;
+      border-radius: 2px;
+      transition: all .2s;
+      white-space: nowrap;
+    }
+
+    .project-link:hover {
+      background: #111;
+      color: #fff;
+      border-color: #111;
+    }
+
+    .project-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+
+    .stack-badge {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      background: #f5f5f5;
+      color: #555;
+      padding: 2px 7px;
+      border-radius: 2px;
+    }
+
+    .project-desc {
+      font-size: 12.5px;
+      color: var(--mid);
+      line-height: 1.65;
+    }
+
+    .project-desc li {
+      list-style: none;
+      padding-left: 14px;
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    .project-desc li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--light);
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .project-desc.plain li {
+      padding-left: 0;
+      margin-bottom: 8px;
+    }
+
+    .project-desc.plain li::before {
+      content: none;
+    }
+
+    /* Certifications */
+    .cert-item {
+      font-size: 12.5px;
+      color: var(--mid);
+      margin-bottom: 7px;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .cert-item::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--light);
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    /* ── FOOTER ── */
+    .footer-bar {
+      background: #f7f7f7;
+      border-top: 1px solid var(--rule);
+      padding: 12px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-bar span {
+      font-size: 11px;
+      color: var(--light);
+      letter-spacing: 0.3px;
+    }
+
+    @media print {
+      body { background: none; padding: 0; }
+      .page { box-shadow: none; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- TOP BAND -->
+  <div class="top-band">
+    <div>
+      <div class="name">Thousif Ahmed R</div>
+      <span class="title-tag">Full-Stack &amp; MERN Developer</span>
+    </div>
+    <div class="contact-grid">
+      <span>thousifrahmed@gmail.com</span>
+      <span>+91 6302590510</span>
+      <span>
+        <a href="https://github.com/THOUSIFAHMEDR" target="_blank">github.com/THOUSIFAHMEDR</a>
+      </span>
+      <span>
+        <a href="https://linkedin.com/in/thousif-ahmed-r-3a4643328" target="_blank">LinkedIn</a>
+      </span>
+      <span>Bangalore, India</span>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Technical Skills</div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">React 19 &amp; Vite</div></div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">JavaScript &amp; TypeScript</div></div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">Tailwind CSS &amp; HTML5/CSS3</div></div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">Node.js &amp; Express</div></div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">MongoDB &amp; Mongoose</div></div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">REST APIs &amp; JWT (bcrypt)</div></div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">SQL (MySQL)</div></div>
+        <div class="skill-row"><div class="skill-dot"></div><div class="skill-name">Python, Java, C</div></div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Tools &amp; Libraries</div>
+        <div class="tag-cloud">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Postman</span>
+          <span class="tag">MongoDB Atlas</span>
+          <span class="tag">Leaflet Map</span>
+          <span class="tag">Pygame</span>
+          <span class="tag">Render</span>
+          <span class="tag">Vercel</span>
+          <span class="tag">Notion</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Soft Skills</div>
+        <div class="soft-item">Problem Solving</div>
+        <div class="soft-item">Consistency &amp; Discipline</div>
+        <div class="soft-item">Quick Learner</div>
+        <div class="soft-item">Team Collaboration</div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Languages</div>
+        <div class="soft-item">English</div>
+        <div class="soft-item">Hindi</div>
+        <div class="soft-item">Urdu</div>
+        <div class="soft-item">Kannada</div>
+        <div class="soft-item">Telugu</div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Hobbies &amp; Interests</div>
+        <div class="soft-item">Fitness &amp; Strength Training</div>
+        <div class="soft-item">Reading Books</div>
+        <div class="soft-item">Traveling</div>
+        <div class="soft-item">Music Listening</div>
+        <div class="soft-item">Video Games</div>
+      </div>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+      <!-- Summary -->
+      <div class="section">
+        <div class="section-head">Professional Summary</div>
+        <p class="summary-text">
+          Motivated BCA student and Full-Stack Developer with hands-on experience building scalable, real-world web applications. Proficient in the MERN stack (MongoDB, Express, React, Node.js), TypeScript, and Python. Passionate about clean UI/UX, robust API architectures, and algorithmic problem-solving.
+        </p>
+      </div>
+
+      <!-- Education -->
+      <div class="section">
+        <div class="section-head">Education</div>
+
+        <div class="edu-item">
+          <div class="edu-header">
+            <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+            <div class="edu-year">2024 – Present</div>
+          </div>
+          <div class="edu-school">East Point College, Bangalore</div>
+          <span class="edu-score">CGPA: 7.86</span>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-header">
+            <div class="edu-degree">PCMC (12th)  – BPSC PU College, Ballari</div>
+            <div class="edu-year">2022 – 2024</div>
+          </div>
+          <span class="edu-score">Score: 87%</span>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-header">
+            <div class="edu-degree">SSLC (10th) – Samskruti School, Ballari</div>
+             <div class="edu-year">2022</div>
+          </div>
+          <span class="edu-score">Score: 86%</span>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="section">
+        <div class="section-head">Projects</div>
+
+        <!-- Vagabond Sky -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-name">Vagabond Sky – Travel &amp; Weather Planner</div>
+            <div class="project-links">
+              <a class="project-link" href="https://weather-travel-app-alpha.vercel.app/" target="_blank">Live ↗</a>
+              <a class="project-link" href="https://github.com/THOUSIFAHMEDR/weather-travel-app" target="_blank">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span class="stack-badge">React 19</span>
+            <span class="stack-badge">TypeScript</span>
+            <span class="stack-badge">Tailwind CSS</span>
+            <span class="stack-badge">Leaflet Map</span>
+            <span class="stack-badge">Weather &amp; AQI APIs</span>
+          </div>
+          <ul class="project-desc">
+            <li>Developed a premium weather and travel planner analyzing real-time atmospheric data and AQI to generate custom compatibility scores and packing checklists.</li>
+            <li>Integrated interactive geographical mapping using Leaflet Map for localization.</li>
+            <li>Implemented dynamic user configurations with custom weather threshold alerts.</li>
+          </ul>
+        </div>
+
+        <!-- Spotify Clone -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-name">Spotify Clone – Full-Stack Music Platform</div>
+            <div class="project-links">
+              <a class="project-link" href="https://thousif-spotify.onrender.com" target="_blank">Live ↗</a>
+              <a class="project-link" href="https://github.com/THOUSIFAHMEDR/spotify-clone" target="_blank">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span class="stack-badge">HTML</span>
+            <span class="stack-badge">CSS</span>
+            <span class="stack-badge">JavaScript</span>
+            <span class="stack-badge">Node.js</span>
+            <span class="stack-badge">Express</span>
+            <span class="stack-badge">MongoDB Atlas</span>
+            <span class="stack-badge">Mongoose</span>
+            <span class="stack-badge">JWT</span>
+            <span class="stack-badge">Render</span>
+          </div>
+          <ul class="project-desc">
+            <li>Built a full-stack Spotify-inspired music platform with a pixel-accurate UI (navbar, sidebar, player bar, multi-section layout).</li>
+            <li>Developed a Node.js + Express REST API with MongoDB Atlas and Mongoose schemas for Songs, Artists, and Users.</li>
+            <li>Implemented secure JWT-based authentication (register / login / protected routes).</li>
+            <li>Built a fully functional music player featuring play/pause, seek controls, volume management, and real-time search.</li>
+          </ul>
+        </div>
+
+        <!-- AI Parking Simulator -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-name">Smart AI Parking Simulator</div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/THOUSIFAHMEDR/Smart-AI-Parking-Simulator" target="_blank">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span class="stack-badge">Python</span>
+            <span class="stack-badge">Pygame</span>
+            <span class="stack-badge">Pathfinding Algorithms</span>
+          </div>
+          <ul class="project-desc">
+            <li>Created an automated parking slot optimizer using pathfinding search and AI allocation algorithms.</li>
+            <li>Simulated real-time vehicle navigation and slot optimization using the Pygame visual library.</li>
+          </ul>
+        </div>
+
+        <!-- AI Search System -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-name">Smart AI Resource Search System</div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/THOUSIFAHMEDR/Smart-AI-Resource-Search-System" target="_blank">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span class="stack-badge">Python</span>
+            <span class="stack-badge">NLP</span>
+            <span class="stack-badge">Vector Embeddings</span>
+          </div>
+          <ul class="project-desc">
+            <li>Engineered a semantic search system for finding localized materials using natural language processing.</li>
+            <li>Implemented vector text embeddings to enable intelligent, context-aware query matching.</li>
+          </ul>
+        </div>
+
+        <!-- Blood Donor App -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-name">Blood Donor Geolocation Prototype</div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/THOUSIFAHMEDR/blood-donor-prototype" target="_blank">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span class="stack-badge">React</span>
+            <span class="stack-badge">TypeScript</span>
+            <span class="stack-badge">Leaflet Map</span>
+          </div>
+          <ul class="project-desc">
+            <li>Designed a health coordination prototype connecting donors to local clinics using real-time geolocation mapping.</li>
+          </ul>
+        </div>
+
+        <!-- Additional Project Highlights -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-name">Additional Project Highlights</div>
+          </div>
+          <ul class="project-desc plain">
+            <li>
+              <strong>Data Explorer:</strong> React app fetching and visualizing live data from 6 REST API endpoints. 
+              <span class="stack-badge">React</span> <span class="stack-badge">Vite</span> <span class="stack-badge">REST API</span>
+              <a href="https://THOUSIFAHMEDR.github.io/my-app" target="_blank" style="text-decoration: none; font-size: 10px; margin-left: 5px; color: var(--light);">Live ↗</a>
+            </li>
+            <li>
+              <strong>Full-Stack To-Do List:</strong> Secure task manager with JWT auth and bcrypt.
+              <span class="stack-badge">Node.js</span> <span class="stack-badge">Express</span> <span class="stack-badge">MongoDB</span>
+              <a href="https://github.com/THOUSIFAHMEDR/full-stack-todo-list" target="_blank" style="text-decoration: none; font-size: 10px; margin-left: 5px; color: var(--light);">GitHub ↗</a>
+            </li>
+            <li>
+              <strong>Notes REST API:</strong> Clean MVC backend utilizing MongoDB Atlas.
+              <span class="stack-badge">Node.js</span> <span class="stack-badge">Express</span> <span class="stack-badge">Mongoose</span>
+              <a href="https://github.com/THOUSIFAHMEDR/notes-api" target="_blank" style="text-decoration: none; font-size: 10px; margin-left: 5px; color: var(--light);">GitHub ↗</a>
+            </li>
+            <li>
+              <strong>Netflix Clone:</strong> Responsive front-end clone of Netflix.
+              <span class="stack-badge">HTML</span> <span class="stack-badge">CSS</span> <span class="stack-badge">JavaScript</span>
+              <a href="https://github.com/THOUSIFAHMEDR/netflix-clone" target="_blank" style="text-decoration: none; font-size: 10px; margin-left: 5px; color: var(--light);">GitHub ↗</a>
+            </li>
+            <li>
+              <strong>Frontend Mini Projects:</strong> Interactive applications (To-Do List, Digital Clock, Quote Generator, Terminal Simulator).
+              <span class="stack-badge">HTML</span> <span class="stack-badge">CSS</span> <span class="stack-badge">JavaScript</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="section">
+        <div class="section-head">Certifications &amp; Learning</div>
+        <div class="cert-item">Self-directed learning through project-based practice and online platforms</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer-bar">
+    <span>+91 6302590510 &nbsp;·&nbsp; thousifrahmed@gmail.com &nbsp;·&nbsp; Bangalore, India</span>
+    <span>github.com/THOUSIFAHMEDR</span>
+  </div>
+
+</div>
+
+</body>
+</html>
