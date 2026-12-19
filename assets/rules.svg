@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="1000" height="190" role="img" aria-label="Working rules: build real things, explain every line, back every claim with evidence">
+  <rect width="1000" height="190" rx="14" fill="#0e1116" stroke="#2a303b"/>
+  <g font-family="monospace">
+    <g><circle cx="42" cy="58" r="5" fill="#ffb000"/><text x="60" y="63" font-size="16" fill="#f1ede4">BUILD REAL THINGS</text></g>
+    <g><circle cx="42" cy="104" r="5" fill="#5ee08a"/><text x="60" y="109" font-size="16" fill="#f1ede4">EXPLAIN EVERY LINE</text></g>
+    <g><circle cx="42" cy="150" r="5" fill="#7cc4ff"/><text x="60" y="155" font-size="16" fill="#f1ede4">BACK CLAIMS WITH EVIDENCE</text></g>
+  </g>
+</svg>

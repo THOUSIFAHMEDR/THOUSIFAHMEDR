@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="320" height="72" role="img" aria-label="Open to internships and collaborations">
+  <rect width="320" height="72" rx="12" fill="#0e1116" stroke="#2a303b"/>
+  <circle cx="36" cy="36" r="8" fill="#5ee08a"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="58" y="42" font-family="-apple-system,'Segoe UI',sans-serif" font-size="15" font-weight="700" fill="#f1ede4">Open to collaborate</text>
+</svg>
