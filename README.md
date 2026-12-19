@@ -1,97 +1,42 @@
 <img src="assets/header.svg" alt="Thousif Ahmed R — full-stack developer, under construction" width="100%">
- 
+
 <br>
- 
-I'm a BCA student who learns full-stack development by shipping it: authentication systems, REST APIs, map-driven interfaces, and, more recently, AI retrieval pipelines. I currently work with a team at **UptoSkills**, contributing to a student learning platform, and I'm looking for internships where I can keep building real things alongside people better than me.
- 
-```text
-▍ now
-▍   shipping     Pragati, a collaborative student platform at UptoSkills
-▍   leading      PMOI, a 14-person build of a market-intelligence system (I own the research-agent module)
-▍   sharpening   DSA and writing logic from scratch, no autopilot
-```
- 
+
+I'm a BCA student who learns full-stack development by shipping it: authentication systems, REST APIs, map-driven interfaces and, more recently, AI retrieval pipelines. I currently work with a team at **UptoSkills**, contributing to a student learning platform, and I'm looking for internships where I can keep building real things alongside people better than me.
+
+<img src="assets/now.svg" alt="Now: shipping Pragati at UptoSkills, leading the PMOI build, sharpening DSA" width="100%">
+
 <br>
- 
-## 01 &nbsp; Toolbox
- 
-| layer | what I use |
-| :-- | :-- |
-| **interface** | `React` `TypeScript` `Tailwind` `Vite` `Leaflet` `HTML` `CSS` `JavaScript` |
-| **server** | `Node.js` `Express` `REST` `JWT` `bcrypt` |
-| **data** | `MongoDB` `Mongoose` `PostgreSQL` `SQL` |
-| **ai** | `Python` `FastAPI` `Gemini API` `FAISS` `embeddings` `PyMuPDF` |
-| **craft** | `Git` `GitHub` `VS Code` `Notion` |
- 
+
+<img src="assets/s-toolbox.svg" alt="01 Toolbox" width="100%">
+<img src="assets/toolbox.svg" alt="Toolbox: React, TypeScript, Tailwind, Node, Express, MongoDB, PostgreSQL, Python, FastAPI, FAISS, Git" width="100%">
+
 <br>
- 
-## 02 &nbsp; Work log
- 
-```text
-2026   UptoSkills        Full Stack Development Intern
-       └─ Pragati: student dashboard, live sessions, assessments and MCQ grading,
-          notifications, course and certification modules, mentor module, API
-          debugging, regression testing. React · Node · Express · PostgreSQL.
-          Team project. Collaborating through Git.
- 
-2026   Netcraftz         AI/ML Intern  (Oct – Nov)
-       └─ AI Document Assistant: PDF ingestion, embeddings, semantic retrieval,
-          answers with page-level citations.
-          Python · FastAPI · Gemini API · FAISS · PyMuPDF.
- 
-2024 → East Point College  BCA
-       └─ Python, AI fundamentals, networking, SQL.
-```
- 
+
+<img src="assets/s-log.svg" alt="02 Work log" width="100%">
+<img src="assets/log.svg" alt="Work log: UptoSkills full stack intern, Netcraftz AI/ML intern, BCA at East Point College" width="100%">
+
 <br>
- 
-## 03 &nbsp; Selected work
- 
-<table>
-<tr>
-<td width="50"><h3>A</h3></td>
-<td>
-<b>Vagabond Sky</b> &nbsp;·&nbsp; <sub>React 19 · TypeScript · Tailwind · Leaflet</sub><br>
-A weather and travel planner. It reads live atmospheric data and air quality, then produces a trip-compatibility score, a clothing checklist, and threshold alerts.<br>
-<a href="https://weather-travel-app-alpha.vercel.app/">live</a> &nbsp;/&nbsp; <a href="https://github.com/THOUSIFAHMEDR/weather-travel-app">code</a>
-</td>
-</tr>
-<tr>
-<td><h3>B</h3></td>
-<td>
-<b>AI Document Assistant</b> &nbsp;·&nbsp; <sub>Python · FastAPI · Gemini API · FAISS</sub><br>
-Ask questions about a PDF and get answers that point back to the exact page they came from. Built during my AI/ML internship.
-</td>
-</tr>
-<tr>
-<td><h3>C</h3></td>
-<td>
-<b>Spotify Clone</b> &nbsp;·&nbsp; <sub>Node · Express · MongoDB · JWT</sub><br>
-Full-stack streaming app with login, a working player, live search, and playlists.<br>
-<a href="https://thousif-spotify.onrender.com">live</a> &nbsp;/&nbsp; <a href="https://github.com/THOUSIFAHMEDR/spotify-clone">code</a>
-</td>
-</tr>
-<tr>
-<td><h3>D</h3></td>
-<td>
-<b>Full-Stack To-Do</b> &nbsp;·&nbsp; <sub>Node · Express · MongoDB · JWT · bcrypt</sub><br>
-Task manager with protected routes, hashed passwords, and full CRUD.<br>
-<a href="https://github.com/THOUSIFAHMEDR/full-stack-todo-list">code</a>
-</td>
-</tr>
-<tr>
-<td><h3>E</h3></td>
-<td>
-<b>College Management Portal</b> &nbsp;·&nbsp; <sub>JWT-secured</sub><br>
-Separate student, mentor, and admin panels with role-based access.
-</td>
-</tr>
-</table>
- 
+
+<img src="assets/s-work.svg" alt="03 Selected work" width="100%">
+
+<p align="center">
+<a href="https://weather-travel-app-alpha.vercel.app/"><img src="assets/c-vagabond.svg" alt="Vagabond Sky: weather and travel planner" width="49%"></a>
+<a href="https://github.com/THOUSIFAHMEDR/AI-Document-Assistant"><img src="assets/c-docassist.svg" alt="AI Document Assistant: ask PDFs questions, get page-cited answers" width="49%"></a>
+</p>
+<p align="center">
+<a href="https://github.com/Soham05102006/UptoSkiill--College-System"><img src="assets/c-college.svg" alt="College Management System: student, mentor and admin panels with JWT" width="49%"></a>
+<img src="assets/c-pragati.svg" alt="Pragati: collaborative student platform from my UptoSkills internship" width="49%">
+</p>
+<p align="center">
+<a href="https://thousif-spotify.onrender.com"><img src="assets/c-spotify.svg" alt="Spotify Clone: full-stack streaming app" width="49%"></a>
+<a href="https://github.com/THOUSIFAHMEDR/full-stack-todo-list"><img src="assets/c-todo.svg" alt="Full-Stack To-Do: protected routes, hashed passwords, CRUD" width="49%"></a>
+</p>
+
 <details>
 <summary><b>Earlier builds</b> &nbsp;(the foundations)</summary>
 <br>
- 
+
 | project | stack | |
 | :-- | :-- | :-- |
 | Notes REST API | Node · Express · Mongoose · MongoDB Atlas, MVC | [code](https://github.com/THOUSIFAHMEDR/notes-api) |
@@ -100,30 +45,22 @@ Separate student, mentor, and admin panels with role-based access.
 | AI Search System | Python · NLP · vector embeddings | [code](https://github.com/THOUSIFAHMEDR/Smart-AI-Resource-Search-System) |
 | AI Parking Simulator | Python · Pygame · algorithms | [code](https://github.com/THOUSIFAHMEDR/Smart-AI-Parking-Simulator) |
 | Netflix Clone | HTML · CSS · JS | [code](https://github.com/THOUSIFAHMEDR/netflix-clone) |
- 
+
 </details>
- 
+
 <br>
- 
-## 04 &nbsp; Working rules
- 
-```text
-1. Build real things. Break them. Fix them. Ship them.
-2. If I can't explain a line, I don't keep it.
-3. Every claim needs evidence, in the code and in the README.
-```
- 
+
+<img src="assets/s-rules.svg" alt="04 Working rules" width="100%">
+<img src="assets/rules.svg" alt="Working rules: build real things, explain every line, back every claim with evidence" width="100%">
+
 <br>
- 
-## 05 &nbsp; Signal
- 
-| | |
-| :-- | :-- |
-| **linkedin** | [thousif-ahmed-r](https://www.linkedin.com/in/thousif-ahmed-r-3a4643328) |
-| **github** | [@THOUSIFAHMEDR](https://github.com/THOUSIFAHMEDR) |
-| **open to** | internships · collaborations · feedback on my code |
- 
-<br>
- 
-<sub>Hand-built README: no stat widgets, no badge wall. Last tuned Dec 2026.</sub>
- 
+
+<img src="assets/s-signal.svg" alt="05 Signal" width="100%">
+
+<p align="center">
+<a href="https://www.linkedin.com/in/thousif-ahmed-r-3a4643328"><img src="assets/b-linkedin.svg" alt="LinkedIn: thousif-ahmed-r" width="32%"></a>
+<a href="https://github.com/THOUSIFAHMEDR"><img src="assets/b-github.svg" alt="GitHub: THOUSIFAHMEDR" width="32%"></a>
+<img src="assets/b-open.svg" alt="Open to internships and collaborations" width="32%">
+</p>
+
+<img src="assets/footer.svg" alt="Hand-built README" width="100%">
