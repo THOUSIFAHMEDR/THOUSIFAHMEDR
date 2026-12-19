@@ -1,102 +1,129 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Thousif%20Ahmed%20R&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=BCA%20Student%20%C2%B7%20Aspiring%20Full%20Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Building+the+web%2C+one+component+at+a+time.;MERN+Stack+Developer+in+Progress.;Turning+ideas+into+real+products.)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Thousif_Ahmed_R-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thousif-ahmed-r-3a4643328)
-[![GitHub](https://img.shields.io/badge/GitHub-THOUSIFAHMEDR-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/THOUSIFAHMEDR)
-[![Live Portfolio](https://img.shields.io/badge/Live%20Project-Spotify%20Clone-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://thousif-spotify.onrender.com)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hey, I'm **Thousif** — a BCA student at East Point College, Bengaluru, with a drive for building clean, functional, and real-world web applications. I'm currently deep in my **MERN Stack journey**, going from frontend to full-stack, one project at a time.
-
+<img src="assets/header.svg" alt="Thousif Ahmed R — full-stack developer, under construction" width="100%">
+ 
+<br>
+ 
+I'm a BCA student who learns full-stack development by shipping it: authentication systems, REST APIs, map-driven interfaces, and, more recently, AI retrieval pipelines. I currently work with a team at **UptoSkills**, contributing to a student learning platform, and I'm looking for internships where I can keep building real things alongside people better than me.
+ 
 ```text
-🎓  BCA @ East Point College, Bengaluru
-🚀  Currently mastering: React · Tailwind CSS · MongoDB · REST APIs
-🔐  Recent focus: REST APIs · JWT Auth · bcrypt · MongoDB Atlas · Leaflet Map
-🌱  Frontend ✅  →  Backend ✅  →  React ✅  →  TypeScript (next)
-💡  Philosophy: Build real things. Break them. Fix them. Ship them.
+▍ now
+▍   shipping     Pragati, a collaborative student platform at UptoSkills
+▍   leading      PMOI, a 14-person build of a market-intelligence system (I own the research-agent module)
+▍   sharpening   DSA and writing logic from scratch, no autopilot
 ```
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![bcrypt](https://img.shields.io/badge/bcrypt-003A70?style=flat-square&logo=lock&logoColor=white)
-
-**Tools & Other**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
----
-
-## 🚀 Projects
-
-| # | Project | Description | Stack | Live | Repo |
-|---|---------|-------------|-------|------|------|
-| 🌤️ | **Vagabond Sky** | Premium Weather & Travel Planner analyzing current atmospheric data and AQI to generate compatibility scores, clothing checklists, and custom threshold alerts | React 19 · TypeScript · Tailwind · Leaflet | [Live →](https://weather-travel-app-alpha.vercel.app/) | [View →](https://github.com/THOUSIFAHMEDR/weather-travel-app) |
-| 🎵 | **Spotify Clone** | Full-stack music streaming app with JWT auth, music player, real-time search & playlist creation | HTML · CSS · JS · Node · Express · MongoDB | [Live →](https://thousif-spotify.onrender.com) | [View →](https://github.com/THOUSIFAHMEDR/spotify-clone) |
-| 🚗 | **AI Parking Simulator** | Intelligent automated parking slot optimizer using AI models | Python · Pygame · Algorithms | — | [View →](https://github.com/THOUSIFAHMEDR/Smart-AI-Parking-Simulator) |
-| 🔍 | **AI Search System** | Semantic search system for finding localized materials using NLP vector embeddings | Python · NLP · Vector Embeddings | — | [View →](https://github.com/THOUSIFAHMEDR/Smart-AI-Resource-Search-System) |
-| 🩸 | **Blood Donor App** | Health coordination prototype connecting donors to local clinics with map locators | React · TypeScript · Leaflet | — | [View →](https://github.com/THOUSIFAHMEDR/blood-donor-prototype) |
-| 🗂️ | **Data Explorer** | React app that fetches & displays live data from 6 REST API endpoints as dynamic cards | React · Vite · REST API | [Live →](https://THOUSIFAHMEDR.github.io/my-app) | [View →](https://github.com/THOUSIFAHMEDR/my-app) |
-| ✅ | **Full-Stack To-Do List** | Secure task manager with user auth, JWT-protected routes, bcrypt password hashing & full CRUD | HTML · CSS · JS · Node · Express · MongoDB · JWT | — | [View →](https://github.com/THOUSIFAHMEDR/full-stack-todo-list) |
-| 📝 | **Notes REST API** | Clean REST API with CRUD, MVC architecture, MongoDB Atlas & environment-based config | Node · Express · MongoDB · Mongoose | — | [View →](https://github.com/THOUSIFAHMEDR/notes-api) |
-| 🎬 | **Netflix Clone** | Responsive front-end clone of Netflix with pixel-perfect UI | HTML · CSS · JS | — | [View →](https://github.com/THOUSIFAHMEDR/netflix-clone) |
-
-> 🔄 *More projects shipping as I progress through my MERN roadmap — stay tuned.*
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=THOUSIFAHMEDR&theme=tokyonight" height="165"/>
-&nbsp;&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=THOUSIFAHMEDR&theme=tokyonight" height="165"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=THOUSIFAHMEDR&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-*Open to collaborations, internships, and building cool things together.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
-
-</div>
+ 
+<br>
+ 
+## 01 &nbsp; Toolbox
+ 
+| layer | what I use |
+| :-- | :-- |
+| **interface** | `React` `TypeScript` `Tailwind` `Vite` `Leaflet` `HTML` `CSS` `JavaScript` |
+| **server** | `Node.js` `Express` `REST` `JWT` `bcrypt` |
+| **data** | `MongoDB` `Mongoose` `PostgreSQL` `SQL` |
+| **ai** | `Python` `FastAPI` `Gemini API` `FAISS` `embeddings` `PyMuPDF` |
+| **craft** | `Git` `GitHub` `VS Code` `Notion` |
+ 
+<br>
+ 
+## 02 &nbsp; Work log
+ 
+```text
+2026   UptoSkills        Full Stack Development Intern
+       └─ Pragati: student dashboard, live sessions, assessments and MCQ grading,
+          notifications, course and certification modules, mentor module, API
+          debugging, regression testing. React · Node · Express · PostgreSQL.
+          Team project. Collaborating through Git.
+ 
+2026   Netcraftz         AI/ML Intern  (Oct – Nov)
+       └─ AI Document Assistant: PDF ingestion, embeddings, semantic retrieval,
+          answers with page-level citations.
+          Python · FastAPI · Gemini API · FAISS · PyMuPDF.
+ 
+2024 → East Point College  BCA
+       └─ Python, AI fundamentals, networking, SQL.
+```
+ 
+<br>
+ 
+## 03 &nbsp; Selected work
+ 
+<table>
+<tr>
+<td width="50"><h3>A</h3></td>
+<td>
+<b>Vagabond Sky</b> &nbsp;·&nbsp; <sub>React 19 · TypeScript · Tailwind · Leaflet</sub><br>
+A weather and travel planner. It reads live atmospheric data and air quality, then produces a trip-compatibility score, a clothing checklist, and threshold alerts.<br>
+<a href="https://weather-travel-app-alpha.vercel.app/">live</a> &nbsp;/&nbsp; <a href="https://github.com/THOUSIFAHMEDR/weather-travel-app">code</a>
+</td>
+</tr>
+<tr>
+<td><h3>B</h3></td>
+<td>
+<b>AI Document Assistant</b> &nbsp;·&nbsp; <sub>Python · FastAPI · Gemini API · FAISS</sub><br>
+Ask questions about a PDF and get answers that point back to the exact page they came from. Built during my AI/ML internship.
+</td>
+</tr>
+<tr>
+<td><h3>C</h3></td>
+<td>
+<b>Spotify Clone</b> &nbsp;·&nbsp; <sub>Node · Express · MongoDB · JWT</sub><br>
+Full-stack streaming app with login, a working player, live search, and playlists.<br>
+<a href="https://thousif-spotify.onrender.com">live</a> &nbsp;/&nbsp; <a href="https://github.com/THOUSIFAHMEDR/spotify-clone">code</a>
+</td>
+</tr>
+<tr>
+<td><h3>D</h3></td>
+<td>
+<b>Full-Stack To-Do</b> &nbsp;·&nbsp; <sub>Node · Express · MongoDB · JWT · bcrypt</sub><br>
+Task manager with protected routes, hashed passwords, and full CRUD.<br>
+<a href="https://github.com/THOUSIFAHMEDR/full-stack-todo-list">code</a>
+</td>
+</tr>
+<tr>
+<td><h3>E</h3></td>
+<td>
+<b>College Management Portal</b> &nbsp;·&nbsp; <sub>JWT-secured</sub><br>
+Separate student, mentor, and admin panels with role-based access.
+</td>
+</tr>
+</table>
+ 
+<details>
+<summary><b>Earlier builds</b> &nbsp;(the foundations)</summary>
+<br>
+ 
+| project | stack | |
+| :-- | :-- | :-- |
+| Notes REST API | Node · Express · Mongoose · MongoDB Atlas, MVC | [code](https://github.com/THOUSIFAHMEDR/notes-api) |
+| Blood Donor App | React · TypeScript · Leaflet | [code](https://github.com/THOUSIFAHMEDR/blood-donor-prototype) |
+| Data Explorer | React · Vite, 6 live REST endpoints | [live](https://THOUSIFAHMEDR.github.io/my-app) · [code](https://github.com/THOUSIFAHMEDR/my-app) |
+| AI Search System | Python · NLP · vector embeddings | [code](https://github.com/THOUSIFAHMEDR/Smart-AI-Resource-Search-System) |
+| AI Parking Simulator | Python · Pygame · algorithms | [code](https://github.com/THOUSIFAHMEDR/Smart-AI-Parking-Simulator) |
+| Netflix Clone | HTML · CSS · JS | [code](https://github.com/THOUSIFAHMEDR/netflix-clone) |
+ 
+</details>
+ 
+<br>
+ 
+## 04 &nbsp; Working rules
+ 
+```text
+1. Build real things. Break them. Fix them. Ship them.
+2. If I can't explain a line, I don't keep it.
+3. Every claim needs evidence, in the code and in the README.
+```
+ 
+<br>
+ 
+## 05 &nbsp; Signal
+ 
+| | |
+| :-- | :-- |
+| **linkedin** | [thousif-ahmed-r](https://www.linkedin.com/in/thousif-ahmed-r-3a4643328) |
+| **github** | [@THOUSIFAHMEDR](https://github.com/THOUSIFAHMEDR) |
+| **open to** | internships · collaborations · feedback on my code |
+ 
+<br>
+ 
+<sub>Hand-built README: no stat widgets, no badge wall. Last tuned Dec 2026.</sub>
+ 
